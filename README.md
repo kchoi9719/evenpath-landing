@@ -1,4 +1,4 @@
-# Steadi landing page + waitlist
+# Evenpath landing page + waitlist
 
 Static landing page (no build step) for validating the GLP-1 companion tracker. Emails go to a Supabase table.
 
